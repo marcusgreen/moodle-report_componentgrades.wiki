@@ -1,0 +1,1 @@
+Export grade information from Assignments using the advanced grading methods to Excel spreadsheet version.
